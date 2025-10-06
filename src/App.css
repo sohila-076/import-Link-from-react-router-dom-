@@ -1,0 +1,17 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+
+@layer components {
+  .nav-link {
+    @apply text-lg font-bold duration-300;
+  }
+
+  .nav-link:hover {
+    @apply text-yellow-500;
+  }
+}
+
